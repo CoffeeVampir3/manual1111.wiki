@@ -23,4 +23,4 @@ You can now use the generated url at the bottom of the page to invite the bot to
 Run the bot by calling `python pybot.py modelpath` for example:
 `python pybot.py models/sd_xl_base_1.0_0.9vae.safetensors`
 
-After a minute or so if there's no errors, the bot should connect, if you type `/t2i` you should see the bot's command pop up in the discord window.
+After a minute or so if there's no errors, the bot should connect, if you type `/generate` you should see the bot's command pop up in the discord window.
